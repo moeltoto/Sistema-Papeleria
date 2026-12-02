@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/dggas/OneDrive/Documents/NetBeansProjects/SistemaPapeleriaFinal/src/conexion/ConexionBD.java</file>
+            <file>file:/C:/Users/dggas/OneDrive/Documents/NetBeansProjects/SistemaPapeleriaFinal/src/dao/CrudDAO.java</file>
+            <file>file:/C:/Users/dggas/OneDrive/Documents/NetBeansProjects/SistemaPapeleriaFinal/src/modelo/Usuario.java</file>
+            <file>file:/C:/Users/dggas/OneDrive/Documents/NetBeansProjects/SistemaPapeleriaFinal/src/modelo/Administrador.java</file>
+            <file>file:/C:/Users/dggas/OneDrive/Documents/NetBeansProjects/SistemaPapeleriaFinal/src/modelo/Trabajador.java</file>
+            <file>file:/C:/Users/dggas/OneDrive/Documents/NetBeansProjects/SistemaPapeleriaFinal/src/dao/UsuarioDAO.java</file>
+            <file>file:/C:/Users/dggas/OneDrive/Documents/NetBeansProjects/SistemaPapeleriaFinal/src/controlador/AuthController.java</file>
+            <file>file:/C:/Users/dggas/OneDrive/Documents/NetBeansProjects/SistemaPapeleriaFinal/src/vista/FrmLogin.java</file>
+            <file>file:/C:/Users/dggas/OneDrive/Documents/NetBeansProjects/SistemaPapeleriaFinal/src/modelo/Categoria.java</file>
+            <file>file:/C:/Users/dggas/OneDrive/Documents/NetBeansProjects/SistemaPapeleriaFinal/src/modelo/Producto.java</file>
+            <file>file:/C:/Users/dggas/OneDrive/Documents/NetBeansProjects/SistemaPapeleriaFinal/src/dao/CategoriaDAO.java</file>
+            <file>file:/C:/Users/dggas/OneDrive/Documents/NetBeansProjects/SistemaPapeleriaFinal/src/dao/ProductoDAO.java</file>
+            <file>file:/C:/Users/dggas/OneDrive/Documents/NetBeansProjects/SistemaPapeleriaFinal/src/controlador/CategoriaController.java</file>
+            <file>file:/C:/Users/dggas/OneDrive/Documents/NetBeansProjects/SistemaPapeleriaFinal/src/controlador/InventarioController.java</file>
+            <file>file:/C:/Users/dggas/OneDrive/Documents/NetBeansProjects/SistemaPapeleriaFinal/src/vista/FrmMenuPrincipal.java</file>
+            <file>file:/C:/Users/dggas/OneDrive/Documents/NetBeansProjects/SistemaPapeleriaFinal/src/vista/FrmCategorias.java</file>
+        </group>
+    </open-files>
+</project-private>
