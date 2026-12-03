@@ -19,6 +19,20 @@
             <file>file:/C:/Users/dggas/OneDrive/Documents/NetBeansProjects/SistemaPapeleriaFinal/src/controlador/InventarioController.java</file>
             <file>file:/C:/Users/dggas/OneDrive/Documents/NetBeansProjects/SistemaPapeleriaFinal/src/vista/FrmMenuPrincipal.java</file>
             <file>file:/C:/Users/dggas/OneDrive/Documents/NetBeansProjects/SistemaPapeleriaFinal/src/vista/FrmCategorias.java</file>
+            <file>file:/C:/Users/dggas/OneDrive/Documents/NetBeansProjects/SistemaPapeleriaFinal/src/vista/FrmInventario.java</file>
+            <file>file:/C:/Users/dggas/OneDrive/Documents/NetBeansProjects/SistemaPapeleriaFinal/src/modelo/TipoPago.java</file>
+            <file>file:/C:/Users/dggas/OneDrive/Documents/NetBeansProjects/SistemaPapeleriaFinal/src/modelo/DetalleVenta.java</file>
+            <file>file:/C:/Users/dggas/OneDrive/Documents/NetBeansProjects/SistemaPapeleriaFinal/src/modelo/Venta.java</file>
+            <file>file:/C:/Users/dggas/OneDrive/Documents/NetBeansProjects/SistemaPapeleriaFinal/src/dao/TipoPagoDAO.java</file>
+            <file>file:/C:/Users/dggas/OneDrive/Documents/NetBeansProjects/SistemaPapeleriaFinal/src/dao/VentaDAO.java</file>
+            <file>file:/C:/Users/dggas/OneDrive/Documents/NetBeansProjects/SistemaPapeleriaFinal/src/util/TicketUtil.java</file>
+            <file>file:/C:/Users/dggas/OneDrive/Documents/NetBeansProjects/SistemaPapeleriaFinal/src/controlador/VentaController.java</file>
+            <file>file:/C:/Users/dggas/OneDrive/Documents/NetBeansProjects/SistemaPapeleriaFinal/src/vista/FrmPuntoVenta.java</file>
+            <file>file:/C:/Users/dggas/OneDrive/Documents/NetBeansProjects/SistemaPapeleriaFinal/src/dao/ReporteDAO.java</file>
+            <file>file:/C:/Users/dggas/OneDrive/Documents/NetBeansProjects/SistemaPapeleriaFinal/src/controlador/ReporteController.java</file>
+            <file>file:/C:/Users/dggas/OneDrive/Documents/NetBeansProjects/SistemaPapeleriaFinal/src/controlador/UsuarioController.java</file>
+            <file>file:/C:/Users/dggas/OneDrive/Documents/NetBeansProjects/SistemaPapeleriaFinal/src/vista/FrmReportes.java</file>
+            <file>file:/C:/Users/dggas/OneDrive/Documents/NetBeansProjects/SistemaPapeleriaFinal/src/vista/FrmUsuarios.java</file>
         </group>
     </open-files>
 </project-private>
