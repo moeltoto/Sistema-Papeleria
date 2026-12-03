@@ -15,7 +15,7 @@ import java.sql.SQLException;
 public class ConexionBD {
     private static final String URL = "jdbc:mysql://localhost:3306/bd_papeleria?useSSL=false&serverTimezone=UTC";
     private static final String USER = "root";
-    private static final String PASS = ""; // Coloca tu clave de MySQL si tienes una
+    private static final String PASS = "CACASECA123";
 
     private ConexionBD() {
     }

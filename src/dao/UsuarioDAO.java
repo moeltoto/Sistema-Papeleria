@@ -101,4 +101,19 @@ public class UsuarioDAO implements CrudDAO<Usuario> {
             return ps.executeUpdate() > 0;
         }
     }
+    
+    public boolean existeUsuario(String usuario, int idExcluir) throws SQLException {
+        String sql = "SELECT COUNT(*) FROM USUARIO WHERE LOWER(Usuario) = LOWER(?) AND id_usuario <> ? AND Estado = TRUE";
+        try (Connection con = ConexionBD.conectar();
+             PreparedStatement ps = con.prepareStatement(sql)) {
+            ps.setString(1, usuario.trim());
+            ps.setInt(2, idExcluir);
+            try (ResultSet rs = ps.executeQuery()) {
+                if (rs.next()) {
+                    return rs.getInt(1) > 0;
+                }
+            }
+        }
+        return false;
+    }
 }
