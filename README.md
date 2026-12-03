@@ -3,7 +3,7 @@
 Aplicación de escritorio desarrollada en **Java (Swing)** bajo arquitectura **MVC + DAO** con persistencia en **MySQL (JDBC)** para automatizar el control de inventario, categorías, punto de venta, generación de tickets y reportes gerenciales.
 
 ## Requisitos de Software
-- **JDK:** Java 20 o superior
+- **JDK:** Java 25
 - **IDE:** Apache NetBeans
 - **Base de Datos:** MySQL 8.x (XAMPP o MySQL Workbench)
 - **Driver:** `mysql-connector-j` (incluido en el proyecto)
