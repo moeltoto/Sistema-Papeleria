@@ -81,8 +81,8 @@ public class FrmPuntoVenta extends javax.swing.JFrame {
                 String.format("%.2f", d.calcularSubtotal())
             });
         }
-        lblSubtotal.setText(String.format("Subtotal: S/ %.2f", controller.getVentaActual().calcularSubtotalBruto()));
-        lblTotal.setText(String.format("TOTAL A PAGAR: S/ %.2f", controller.getVentaActual().calcularTotal()));
+        lblSubtotal.setText(String.format("S/ %.2f", controller.getVentaActual().calcularSubtotalBruto()));
+        lblTotal.setText(String.format("S/ %.2f", controller.getVentaActual().calcularTotal()));
     }
 
     /**
@@ -152,6 +152,12 @@ public class FrmPuntoVenta extends javax.swing.JFrame {
 
         jLabel5.setText("Descuento (S/.):");
 
+        txtDescuento.addKeyListener(new java.awt.event.KeyAdapter() {
+            public void keyReleased(java.awt.event.KeyEvent evt) {
+                txtDescuentoKeyReleased(evt);
+            }
+        });
+
         jLabel6.setText("Recibido (S/.):");
 
         btnCancelarVenta.setText("Cancelar Venta");
@@ -184,7 +190,7 @@ public class FrmPuntoVenta extends javax.swing.JFrame {
                     .addGroup(layout.createSequentialGroup()
                         .addComponent(jLabel3)
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                        .addComponent(cbProducto, javax.swing.GroupLayout.PREFERRED_SIZE, 300, javax.swing.GroupLayout.PREFERRED_SIZE)
+                        .addComponent(cbProducto, javax.swing.GroupLayout.PREFERRED_SIZE, 438, javax.swing.GroupLayout.PREFERRED_SIZE)
                         .addGap(18, 18, 18)
                         .addComponent(jLabel4)
                         .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
@@ -329,6 +335,22 @@ public class FrmPuntoVenta extends javax.swing.JFrame {
             JOptionPane.showMessageDialog(this, "Error al procesar la venta: " + ex.getMessage(), "Error Crítico", JOptionPane.ERROR_MESSAGE);
         }
     }//GEN-LAST:event_btnCobrarActionPerformed
+
+    private void txtDescuentoKeyReleased(java.awt.event.KeyEvent evt) {//GEN-FIRST:event_txtDescuentoKeyReleased
+        // TODO add your handling code here:
+        try {
+            String texto = txtDescuento.getText().trim();
+            double desc = texto.isEmpty() ? 0.0 : Double.parseDouble(texto);
+            controller.aplicarDescuento(desc);
+            lblTotal.setText(String.format("S/ %.2f", controller.getVentaActual().calcularTotal()));
+        } catch (NumberFormatException ex) {
+        } catch (IllegalArgumentException ex) {
+            JOptionPane.showMessageDialog(this, ex.getMessage(), "Descuento inválido", JOptionPane.WARNING_MESSAGE);
+            txtDescuento.setText("");
+            controller.aplicarDescuento(0.0);
+            lblTotal.setText(String.format("S/ %.2f", controller.getVentaActual().calcularTotal()));
+        }
+    }//GEN-LAST:event_txtDescuentoKeyReleased
 
     /**
      * @param args the command line arguments

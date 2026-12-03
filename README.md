@@ -25,7 +25,7 @@ Ejecutar la clase principal `vista.FrmLogin` (`Shift + F6` en NetBeans).
 | **Trabajador** | `trabajador` | `1234` | Acceso operativo (Inventario y Punto de Venta) |
 
 ## Integrantes del Grupo
-- **Diego Enrique Gastelú Olivo**
-- *(Agregar nombre del integrante 2)*
-- *(Agregar nombre del integrante 3)*
-- *(Agregar nombre del integrante 4)*
+- *Angel Jonas Avila Diaz*
+- *Owen Junior Ampudia Estrella*
+- *Diego Enrique Gastelú Olivo*
+- *Alexander Alonso Gutierrez Ildefonso*
